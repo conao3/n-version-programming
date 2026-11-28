@@ -1,8 +1,14 @@
-#+title: N-Version Programming
 #+author: conao3
 
-[[https://github.com/conao3/n-version-programming/blob/master/LICENSE][https://img.shields.io/github/license/conao3/n-version-programming.svg?style=flat-square]]
-[[https://github.com/conao3/n-version-programming/releases][https://img.shields.io/github/tag/conao3/n-version-programming.svg?style=flat-square]]
+#+html: <p align="center"><img src="docs/assets/banner.png" alt="n-version-programming: Runs quicksort in many languages and uses majority voting to mask bugs" width="880"></p>
+
+#+html: <p align="center"><strong>Runs quicksort in many languages and uses majority voting to mask bugs</strong></p>
+
+#+html: <p align="center"><a href="LICENSE"><img src="https://img.shields.io/github/license/conao3/n-version-programming" alt="License"></a> <a href="https://github.com/conao3/n-version-programming/stargazers"><img src="https://img.shields.io/github/stars/conao3/n-version-programming?style=flat" alt="GitHub stars"></a></p>
+
+#+html: <p align="center"><a href="#features">Features</a> | <a href="#usage">Usage</a> | <a href="#license">License</a></p>
+
+#+html: <h1>n-version-programming</h1>
 
 * Overview
 
